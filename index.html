@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Candidate Name — Data Analyst | Demo Codigo Latino NZ</title>
+  <meta name="description" content="Demo personal site by Codigo Latino NZ — example of what we build for our clients." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="demo-banner">
+    <span>📌 Esta es una <strong>página demo</strong> creada por <a href="https://codigolatino.dev" target="_blank" rel="noopener">Codigo Latino NZ</a>. Tu versión tendrá tu información, foto y proyectos reales.</span>
+  </div>
+
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="nav__logo" href="#top">[Tu Nombre]</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="container">
+        <p class="hero__eyebrow">Hi, I'm</p>
+        <h1 class="hero__name">Candidate Name</h1>
+        <p class="hero__title">Data Analyst <span class="dot">·</span> Aspiring Data Scientist</p>
+        <p class="hero__location">📍 [Tu ubicación], New Zealand <span class="dot">·</span> Open to relocation</p>
+        <p class="hero__visa">✅ Eligible to work full-time in NZ — PSWV (full work rights through 2027)</p>
+        <div class="hero__cta">
+          <a href="#contact" class="btn btn--primary">Get in touch</a>
+          <a href="#projects" class="btn btn--ghost">See my work</a>
+          <a href="#" class="btn btn--ghost" onclick="event.preventDefault();">Download CV</a>
+        </div>
+        <div class="hero__socials">
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+          <a href="#" aria-label="GitHub">GitHub</a>
+          <a href="mailto:hello@example.com" aria-label="Email">Email</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section__title">About</h2>
+        <div class="about__grid">
+          <div class="about__text">
+            <p>[2–3 párrafos contando tu historia: de dónde vienes, qué te apasiona del mundo de los datos, qué buscas en NZ — esto se reemplaza con tu texto real.]</p>
+            <p>Dual background: 10+ years applying structured analysis in a previous career, combined with a Master of Applied Data Science completed in New Zealand. I bring analytical rigour together with a genuine curiosity for finding patterns that drive real-world impact.</p>
+            <p>Currently looking for my first Data Analyst role in NZ. Particularly interested in sectors where data improves decisions that affect people — health, education, sustainability.</p>
+          </div>
+          <aside class="about__quick">
+            <h3>Quick facts</h3>
+            <ul>
+              <li><strong>Based in:</strong> [Tu ciudad], NZ</li>
+              <li><strong>Visa:</strong> PSWV — full work rights through 2027</li>
+              <li><strong>Languages:</strong> Spanish (native), English (C1)</li>
+              <li><strong>Open to:</strong> Remote, hybrid, on-site</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title">Skills</h2>
+        <div class="skills__grid">
+          <div class="skills__card">
+            <h3>Data &amp; Analytics</h3>
+            <ul class="tags">
+              <li>Python</li><li>pandas</li><li>NumPy</li><li>SQL</li><li>Excel (advanced)</li><li>Tableau</li><li>Power BI</li>
+            </ul>
+          </div>
+          <div class="skills__card">
+            <h3>Machine Learning</h3>
+            <ul class="tags">
+              <li>scikit-learn</li><li>Regression</li><li>Classification</li><li>Clustering</li><li>Feature engineering</li><li>Model evaluation</li>
+            </ul>
+          </div>
+          <div class="skills__card">
+            <h3>Tools &amp; Workflow</h3>
+            <ul class="tags">
+              <li>Git &amp; GitHub</li><li>Jupyter</li><li>VS Code</li><li>Linux CLI</li><li>Markdown</li><li>Notion</li>
+            </ul>
+          </div>
+          <div class="skills__card">
+            <h3>Soft Skills</h3>
+            <ul class="tags">
+              <li>Stakeholder communication</li><li>Cross-functional teams</li><li>Bilingual (ES/EN)</li><li>Mentoring</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section__title">Featured Projects</h2>
+        <p class="section__lead">A selection of public projects on GitHub. Each one ships with a notebook, a detailed README and clear results.</p>
+
+        <div class="projects__grid">
+
+          <article class="project-card">
+            <div class="project-card__icon">📊</div>
+            <h3>Customer Churn Prediction</h3>
+            <p>Binary classification model on a real telecom dataset. End-to-end pipeline: cleaning, feature engineering, model comparison (Logistic Regression, Random Forest, XGBoost) and evaluation with ROC-AUC.</p>
+            <ul class="tags tags--small">
+              <li>Python</li><li>scikit-learn</li><li>pandas</li><li>matplotlib</li>
+            </ul>
+            <div class="project-card__links">
+              <a href="#">GitHub</a>
+              <a href="#">Notebook</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__icon">📈</div>
+            <h3>NZ Housing Market Dashboard</h3>
+            <p>Exploratory analysis of the New Zealand housing market (2018–2024) using public Stats NZ data. Interactive Tableau dashboard with filters by region, property type and year.</p>
+            <ul class="tags tags--small">
+              <li>Tableau</li><li>SQL</li><li>Python</li><li>Data viz</li>
+            </ul>
+            <div class="project-card__links">
+              <a href="#">GitHub</a>
+              <a href="#">Live demo</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__icon">💬</div>
+            <h3>Sentiment Analysis — NZ Tweets</h3>
+            <p>Sentiment analysis on 50K tweets covering trending topics in New Zealand. NLP preprocessing, comparison between VADER and a custom-trained model, and visualisation of sentiment trends over time.</p>
+            <ul class="tags tags--small">
+              <li>Python</li><li>NLTK</li><li>spaCy</li><li>scikit-learn</li>
+            </ul>
+            <div class="project-card__links">
+              <a href="#">GitHub</a>
+              <a href="#">Article</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__icon">🛒</div>
+            <h3>Retail Sales Analysis</h3>
+            <p>Sales pattern analysis on a global retail dataset. SQL for extraction, Python for statistical analysis, and data-driven recommendations for inventory optimisation.</p>
+            <ul class="tags tags--small">
+              <li>SQL</li><li>Python</li><li>pandas</li><li>seaborn</li>
+            </ul>
+            <div class="project-card__links">
+              <a href="#">GitHub</a>
+              <a href="#">Notebook</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title">Experience</h2>
+        <ol class="timeline">
+
+          <li class="timeline__item">
+            <div class="timeline__date">2025 — Present</div>
+            <h3>Customer Specialist <span class="muted">— [Retail Brand], [NZ City]</span></h3>
+            <p>Customer-facing role with measurable contributions to POS data accuracy and team training. Strengthened bilingual communication and structured problem-solving in a fast-paced retail environment.</p>
+          </li>
+
+          <li class="timeline__item">
+            <div class="timeline__date">2014 — 2024</div>
+            <h3>Senior Practitioner <span class="muted">— [Previous Sector], Latin America</span></h3>
+            <p>10+ years managing structured records and reporting across multidisciplinary teams. Developed strong skills in data integrity, longitudinal record-keeping, statistical interpretation and stakeholder reporting — directly transferable to data analyst work.</p>
+          </li>
+
+          <li class="timeline__item">
+            <div class="timeline__date">2023 — 2024</div>
+            <h3>Volunteer Data Analyst <span class="muted">— [Non-profit Organisation]</span></h3>
+            <p>Pro-bono data work supporting reporting and impact measurement for an NZ-based organisation. Cleaned and structured donor and beneficiary datasets in Python.</p>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+    <section id="education" class="section">
+      <div class="container">
+        <h2 class="section__title">Education</h2>
+        <ul class="education__list">
+          <li>
+            <h3>Master of Applied Data Science</h3>
+            <p class="muted">[New Zealand University] <span class="dot">·</span> 2024 – 2025</p>
+            <p>Coursework: Statistical Learning, Big Data, Data Visualisation, Ethics in AI. Capstone project: [your capstone topic].</p>
+          </li>
+          <li>
+            <h3>Bachelor's Degree</h3>
+            <p class="muted">[Latin American University] <span class="dot">·</span> 2008 – 2013</p>
+          </li>
+          <li>
+            <h3>TEFL Certification</h3>
+            <p class="muted">2022</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section section--contact">
+      <div class="container">
+        <h2 class="section__title">Get in touch</h2>
+        <p class="section__lead">Open to data analyst roles in New Zealand. Remote, hybrid or on-site.</p>
+        <div class="contact__cards">
+          <a href="mailto:hello@example.com" class="contact__card">
+            <strong>Email</strong>
+            <span>hello@example.com</span>
+          </a>
+          <a href="#" class="contact__card">
+            <strong>LinkedIn</strong>
+            <span>linkedin.com/in/yourname</span>
+          </a>
+          <a href="#" class="contact__card">
+            <strong>GitHub</strong>
+            <span>github.com/yourusername</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Candidate Name</p>
+      <p>Built with <a href="https://codigolatino.dev" target="_blank" rel="noopener">Código Latino NZ</a> 🇳🇿</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
